@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🍃 Leaf Health Check
 
 **Intelligent AI-Powered Plant Disease Detection System**
